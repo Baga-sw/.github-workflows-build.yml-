@@ -1,0 +1,47 @@
+# Android Build Files
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# NDK Build Files
+*.o
+*.a
+*.d
+/app/src/main/obj/
+/app/src/main/libs/
+
+# Build Output
+/build/
+/app/build/
+
+# Backup Files
+*.bak
+*~
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Android Studio
+.idea/
+*.iml
+captures/
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
